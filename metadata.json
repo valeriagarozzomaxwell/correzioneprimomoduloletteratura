@@ -1,0 +1,6 @@
+{
+  "name": "Correzione verifica — Poesia delle origini",
+  "description": "Applicazione didattica per la LIM dedicata alla correzione in classe della verifica sulla poesia delle origini (Iacopo da Lentini, Guido Cavalcanti, Guido Guinizzelli).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
